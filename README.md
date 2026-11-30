@@ -5,9 +5,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 ## Current status
 
 - [Notebook 00](notebooks/00_pjm_records_and_clean_comparisons.ipynb) has been run and verified. The pilot pairs 30 successive forecasts across five PJM zones for summers 2023–2025. The Dominion 2025 example is a data check. The held-out analysis is planned in Notebook 17.
-- [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb) has been run and verified. It uses the paired CSV to produce forecast error summaries, a whole-summer bootstrap demonstration, and three study figures.
+- [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb) has been run and verified. It summarizes forecast errors on the matched sample and assesses sensitivity using leave-one-summer-out estimates and a whole-summer bootstrap.
 - Notebooks 02–18 are scaffolded.
-- **Next step.** Open [Figure 1](figures/notebook_01/01_absolute_errors.png), then answer its prompt in Notebook 01 before expanding the worked answer.
 
 ## Reproduce the pilot
 
