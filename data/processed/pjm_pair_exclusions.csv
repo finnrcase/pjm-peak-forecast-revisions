@@ -1,0 +1,16 @@
+zone,target_summer,peak_definition,older_forecast_vintage,newer_forecast_vintage,exclusion_reason
+AEP,2023,noncoincident_unrestricted_zonal_summer_peak,2023,2024,Newer vintage is after target summer
+AEP,2023,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+AEP,2024,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+BGE,2023,noncoincident_unrestricted_zonal_summer_peak,2023,2024,Newer vintage is after target summer
+BGE,2023,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+BGE,2024,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+COMED,2023,noncoincident_unrestricted_zonal_summer_peak,2023,2024,Newer vintage is after target summer
+COMED,2023,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+COMED,2024,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+DOM,2023,noncoincident_unrestricted_zonal_summer_peak,2023,2024,Newer vintage is after target summer
+DOM,2023,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+DOM,2024,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+PECO,2023,noncoincident_unrestricted_zonal_summer_peak,2023,2024,Newer vintage is after target summer
+PECO,2023,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer
+PECO,2024,noncoincident_unrestricted_zonal_summer_peak,2024,2025,Newer vintage is after target summer

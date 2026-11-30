@@ -1,0 +1,44 @@
+# Do Grid Demand Forecast Revisions Improve Accuracy? Evidence from PJM
+
+When PJM revises its summer electricity peak forecast, does accuracy improve? We compare successive annual forecasts for the same PJM zone and target summer against the same eventual weather-normalized peak. The held-out comparison uses the older forecast, newer forecast, fixed halfway update, and latest weather-normalized peak publicly available at the newer forecast’s issue date. All four are scored on the same later summers. A secondary analysis examines the association between accuracy gains and the size of large-customer demand adjustments.
+
+## Current status
+
+- [Notebook 00](notebooks/00_pjm_records_and_clean_comparisons.ipynb) has been run and verified. The pilot pairs 30 successive forecasts across five PJM zones for summers 2023–2025. The Dominion 2025 example is a data check. The held-out analysis is planned in Notebook 17.
+- Notebooks 01–18 are scaffolded.
+- **Next step.** Open [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb), load the paired CSV, and summarize signed errors, absolute errors, and revision gains on the matched sample. Use whole summers as the resampling unit for uncertainty.
+
+## Reproduce the pilot
+
+From the repository root, install the Python dependencies and execute Notebook 00. The notebook downloads the public PJM sources into an ignored cache and checks their hashes.
+
+```sh
+python3 -m pip install pandas openpyxl pymupdf nbclient ipykernel
+jupyter execute --timeout=1800 --inplace notebooks/00_pjm_records_and_clean_comparisons.ipynb
+```
+
+- [Paired forecasts and outcomes](data/processed/pjm_forecast_pairs.csv)
+- [Excluded comparisons](data/processed/pjm_pair_exclusions.csv)
+- [Public source manifest](data/processed/pjm_source_manifest.csv)
+
+## Notebook index
+
+- [00 · PJM Records and Clean Comparisons](notebooks/00_pjm_records_and_clean_comparisons.ipynb)
+- [01 · Forecast Errors, Descriptive Statistics, and Uncertainty](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb)
+- [02 · OLS, Model Fit, and Inference](notebooks/02_ols_model_fit_and_inference.ipynb)
+- [03 · Dummies, Group Effects, ANOVA, and Chow](notebooks/03_dummies_group_effects_anova_and_chow.ipynb)
+- [04 · Marginal Effects and Transformations](notebooks/04_marginal_effects_and_transformations.ipynb)
+- [05 · Heteroskedasticity Tests](notebooks/05_heteroskedasticity_tests.ipynb)
+- [06 · Robust Standard Errors, WLS, and GLS](notebooks/06_robust_standard_errors_wls_and_gls.ipynb)
+- [07 · Serial Correlation and HAC](notebooks/07_serial_correlation_and_hac.ipynb)
+- [08 · Residual Shape, Specification, and Collinearity](notebooks/08_residual_shape_specification_and_collinearity.ipynb)
+- [09 · Outliers, Leverage, and Influence](notebooks/09_outliers_leverage_and_influence.ipynb)
+- [10 · Model Selection, Prediction, and Explainability](notebooks/10_model_selection_prediction_and_explainability.ipynb)
+- [11 · Missing Data and Sample Design](notebooks/11_missing_data_and_sample_design.ipynb)
+- [12 · Panel Data and Fixed Effects](notebooks/12_panel_data_and_fixed_effects.ipynb)
+- [13 · Random Effects and Panel Model Selection](notebooks/13_random_effects_and_panel_model_selection.ipynb)
+- [14 · Causal Design and Difference-in-Differences](notebooks/14_causal_design_and_difference_in_differences.ipynb)
+- [15 · Instrumental Variables and 2SLS](notebooks/15_instrumental_variables_and_2sls.ipynb)
+- [16 · Simultaneous Supply and Demand](notebooks/16_simultaneous_supply_and_demand.ipynb)
+- [17 · Held-Out PJM Results and Project Brief](notebooks/17_held_out_pjm_results_and_project_brief.ipynb)
+- [18 · Mixed Final Review](notebooks/18_mixed_final_review.ipynb)
