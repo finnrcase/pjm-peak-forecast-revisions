@@ -5,8 +5,9 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 ## Current status
 
 - [Notebook 00](notebooks/00_pjm_records_and_clean_comparisons.ipynb) has been run and verified. The pilot pairs 30 successive forecasts across five PJM zones for summers 2023–2025. The Dominion 2025 example is a data check. The held-out analysis is planned in Notebook 17.
-- Notebooks 01–18 are scaffolded.
-- **Next step.** Open [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb), load the paired CSV, and summarize signed errors, absolute errors, and revision gains on the matched sample. Use whole summers as the resampling unit for uncertainty.
+- [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb) has been run and verified. It uses the paired CSV to produce forecast error summaries, a whole-summer bootstrap demonstration, and three study figures.
+- Notebooks 02–18 are scaffolded.
+- **Next step.** Open [Figure 1](figures/notebook_01/01_absolute_errors.png), then answer its prompt in Notebook 01 before expanding the worked answer.
 
 ## Reproduce the pilot
 
@@ -20,6 +21,19 @@ jupyter execute --timeout=1800 --inplace notebooks/00_pjm_records_and_clean_comp
 - [Paired forecasts and outcomes](data/processed/pjm_forecast_pairs.csv)
 - [Excluded comparisons](data/processed/pjm_pair_exclusions.csv)
 - [Public source manifest](data/processed/pjm_source_manifest.csv)
+
+## Reproduce Notebook 01
+
+Run from the repository root with the paired CSV from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy matplotlib nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb
+```
+
+- [Figure 1 · Matched absolute errors](figures/notebook_01/01_absolute_errors.png)
+- [Figure 2 · Distribution of revision gains](figures/notebook_01/02_revision_gain_distribution.png)
+- [Figure 3 · Leave-one-summer-out means](figures/notebook_01/03_leave_one_summer_out.png)
 
 ## Notebook index
 
