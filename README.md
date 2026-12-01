@@ -7,7 +7,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 00](notebooks/00_pjm_records_and_clean_comparisons.ipynb) has been run and verified. The pilot pairs 30 successive forecasts across five PJM zones for summers 2023–2025. The Dominion 2025 example is a data check. The held-out analysis is planned in Notebook 17.
 - [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb) has been run and verified. It summarizes forecast errors on the matched sample and assesses sensitivity using leave-one-summer-out estimates and a whole-summer bootstrap.
 - [Notebook 02](notebooks/02_ols_model_fit_and_inference.ipynb) has been run and verified. It fits a descriptive regression to PJM revisions and uses simulated data to compare model fit, tests, and intervals.
-- Notebooks 03–18 are scaffolded.
+- [Notebook 03](notebooks/03_dummies_group_effects_anova_and_chow.ipynb) has been run and verified. It compares PJM revision gains by zone and uses simulated data to demonstrate group regression, analysis of variance, pairwise contrasts, and the Chow test.
+- Notebooks 04–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -46,6 +47,19 @@ jupyter execute --timeout=180 --inplace notebooks/02_ols_model_fit_and_inference
 
 - [Figure 1 · PJM updates and corrections](figures/notebook_02/01_announced_update_and_correction_needed.png)
 - [Figure 2 · Mean and prediction intervals](figures/notebook_02/02_mean_and_prediction_intervals.png)
+
+## Reproduce Notebook 03
+
+Run from the repository root with the paired CSV from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy matplotlib scipy statsmodels==0.15.0 nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/03_dummies_group_effects_anova_and_chow.ipynb
+```
+
+- [Figure 1 · PJM revision gains by zone](figures/notebook_03/01_revision_gains_by_zone.png)
+- [Figure 2 · Simulated group regression lines](figures/notebook_03/02_common_and_group_specific_slopes.png)
+- [Figure 3 · Simulated means by schedule](figures/notebook_03/03_group_by_schedule_interaction.png)
 
 ## Notebook index
 
