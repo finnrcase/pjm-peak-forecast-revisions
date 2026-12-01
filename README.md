@@ -6,7 +6,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 
 - [Notebook 00](notebooks/00_pjm_records_and_clean_comparisons.ipynb) has been run and verified. The pilot pairs 30 successive forecasts across five PJM zones for summers 2023–2025. The Dominion 2025 example is a data check. The held-out analysis is planned in Notebook 17.
 - [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb) has been run and verified. It summarizes forecast errors on the matched sample and assesses sensitivity using leave-one-summer-out estimates and a whole-summer bootstrap.
-- Notebooks 02–18 are scaffolded.
+- [Notebook 02](notebooks/02_ols_model_fit_and_inference.ipynb) has been run and verified. It fits a descriptive regression to PJM revisions and uses simulated data to compare model fit, tests, and intervals.
+- Notebooks 03–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -34,11 +35,23 @@ jupyter execute --timeout=180 --inplace notebooks/01_forecast_errors_descriptive
 - [Figure 2 · Distribution of revision gains](figures/notebook_01/02_revision_gain_distribution.png)
 - [Figure 3 · Leave-one-summer-out means](figures/notebook_01/03_leave_one_summer_out.png)
 
+## Reproduce Notebook 02
+
+Run from the repository root with the paired CSV from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy matplotlib scipy statsmodels==0.15.0 nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/02_ols_model_fit_and_inference.ipynb
+```
+
+- [Figure 1 · PJM updates and corrections](figures/notebook_02/01_announced_update_and_correction_needed.png)
+- [Figure 2 · Mean and prediction intervals](figures/notebook_02/02_mean_and_prediction_intervals.png)
+
 ## Notebook index
 
 - [00 · PJM Records and Clean Comparisons](notebooks/00_pjm_records_and_clean_comparisons.ipynb)
 - [01 · Forecast Errors, Descriptive Statistics, and Uncertainty](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb)
-- [02 · OLS, Model Fit, and Inference](notebooks/02_ols_model_fit_and_inference.ipynb)
+- [02 · Ordinary Least Squares (OLS), Model Fit, and Inference](notebooks/02_ols_model_fit_and_inference.ipynb)
 - [03 · Dummies, Group Effects, ANOVA, and Chow](notebooks/03_dummies_group_effects_anova_and_chow.ipynb)
 - [04 · Marginal Effects and Transformations](notebooks/04_marginal_effects_and_transformations.ipynb)
 - [05 · Heteroskedasticity Tests](notebooks/05_heteroskedasticity_tests.ipynb)
