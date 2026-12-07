@@ -14,7 +14,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 07](notebooks/07_serial_correlation_and_hac.ipynb) has been run and verified. It covers serial correlation diagnostics and HAC standard errors.
 - [Notebook 08](notebooks/08_residual_shape_specification_and_collinearity.ipynb) has been run and verified. It covers residual shape, mean specification, and collinearity diagnostics.
 - [Notebook 09](notebooks/09_outliers_leverage_and_influence.ipynb) has been run and verified. It covers outlier screens, leverage, and influence diagnostics.
-- Notebooks 10–18 are scaffolded.
+- [Notebook 10](notebooks/10_model_selection_prediction_and_explainability.ipynb) has been run and verified. It covers model selection, validation, and local attribution.
+- Notebooks 11–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -132,6 +133,15 @@ jupyter execute --timeout=180 --inplace notebooks/09_outliers_leverage_and_influ
 ```
 
 - [Figure 1 · Fitted line and residual leverage](figures/notebook_09/01_ols_fit_and_leverage.png)
+
+## Reproduce Notebook 10
+
+Run from the repository root with the paired CSV from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/10_model_selection_prediction_and_explainability.ipynb
+```
 
 ## Notebook index
 
