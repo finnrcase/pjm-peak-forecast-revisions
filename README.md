@@ -16,7 +16,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 09](notebooks/09_outliers_leverage_and_influence.ipynb) has been run and verified. It covers outlier screens, leverage, and influence diagnostics.
 - [Notebook 10](notebooks/10_model_selection_prediction_and_explainability.ipynb) has been run and verified. It covers model selection, validation, and local attribution.
 - [Notebook 11](notebooks/11_missing_data_and_sample_design.ipynb) has been run and verified. It covers coverage audits and estimation with missing outcomes.
-- Notebooks 12–18 are scaffolded.
+- [Notebook 12](notebooks/12_panel_data_and_fixed_effects.ipynb) has been run and verified. It audits PJM panel coverage and illustrates fixed effects on synthetic data.
+- Notebooks 13–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -151,6 +152,15 @@ Run from the repository root with the paired and exclusions CSVs from Notebook 0
 ```sh
 python3 -m pip install pandas numpy nbclient ipykernel
 jupyter execute --timeout=180 --inplace notebooks/11_missing_data_and_sample_design.ipynb
+```
+
+## Reproduce Notebook 12
+
+Run from the repository root with the paired CSV from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy scipy nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/12_panel_data_and_fixed_effects.ipynb
 ```
 
 ## Notebook index
