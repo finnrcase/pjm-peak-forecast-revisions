@@ -9,7 +9,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 02](notebooks/02_ols_model_fit_and_inference.ipynb) has been run and verified. It fits a descriptive regression to PJM revisions and uses simulated data to compare model fit, tests, and intervals.
 - [Notebook 03](notebooks/03_dummies_group_effects_anova_and_chow.ipynb) has been run and verified. It compares PJM revision gains by zone and uses simulated data to demonstrate group regression, analysis of variance, pairwise contrasts, and the Chow test.
 - [Notebook 04](notebooks/04_marginal_effects_and_transformations.ipynb) has been run and verified. It covers marginal slopes and transformation tests.
-- Notebooks 05–18 are scaffolded.
+- [Notebook 05](notebooks/05_heteroskedasticity_tests.ipynb) has been run and verified. It compares residual plots and heteroskedasticity tests.
+- Notebooks 06–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -72,6 +73,17 @@ jupyter execute --timeout=180 --inplace notebooks/04_marginal_effects_and_transf
 ```
 
 - [Figure 1 · Revision gain and marginal slope](figures/notebook_04/01_pjm_quadratic_and_marginal_slope.png)
+
+## Reproduce Notebook 05
+
+Run from the repository root with the paired CSV from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy matplotlib scipy nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/05_heteroskedasticity_tests.ipynb
+```
+
+- [Figure 1 · Residuals versus fitted values](figures/notebook_05/01_residuals_vs_fitted.png)
 
 ## Notebook index
 
