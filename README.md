@@ -12,7 +12,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 05](notebooks/05_heteroskedasticity_tests.ipynb) has been run and verified. It compares residual plots and heteroskedasticity tests.
 - [Notebook 06](notebooks/06_robust_standard_errors_wls_and_gls.ipynb) has been run and verified. It compares robust standard errors and covariance-based fits.
 - [Notebook 07](notebooks/07_serial_correlation_and_hac.ipynb) has been run and verified. It covers serial correlation diagnostics and HAC standard errors.
-- Notebooks 08–18 are scaffolded.
+- [Notebook 08](notebooks/08_residual_shape_specification_and_collinearity.ipynb) has been run and verified. It covers residual shape, mean specification, and collinearity diagnostics.
+- Notebooks 09–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -108,6 +109,17 @@ jupyter execute --timeout=180 --inplace notebooks/07_serial_correlation_and_hac.
 ```
 
 - [Figure 1 · Residuals in time order](figures/notebook_07/01_ordered_residuals.png)
+
+## Reproduce Notebook 08
+
+Run from the repository root with the paired CSV from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy matplotlib scipy nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/08_residual_shape_specification_and_collinearity.ipynb
+```
+
+- [Figure 1 · Regression diagnostics](figures/notebook_08/01_regression_diagnostics.png)
 
 ## Notebook index
 
