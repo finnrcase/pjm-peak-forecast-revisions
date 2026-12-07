@@ -15,7 +15,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 08](notebooks/08_residual_shape_specification_and_collinearity.ipynb) has been run and verified. It covers residual shape, mean specification, and collinearity diagnostics.
 - [Notebook 09](notebooks/09_outliers_leverage_and_influence.ipynb) has been run and verified. It covers outlier screens, leverage, and influence diagnostics.
 - [Notebook 10](notebooks/10_model_selection_prediction_and_explainability.ipynb) has been run and verified. It covers model selection, validation, and local attribution.
-- Notebooks 11–18 are scaffolded.
+- [Notebook 11](notebooks/11_missing_data_and_sample_design.ipynb) has been run and verified. It covers coverage audits and estimation with missing outcomes.
+- Notebooks 12–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -141,6 +142,15 @@ Run from the repository root with the paired CSV from Notebook 00.
 ```sh
 python3 -m pip install pandas numpy nbclient ipykernel
 jupyter execute --timeout=180 --inplace notebooks/10_model_selection_prediction_and_explainability.ipynb
+```
+
+## Reproduce Notebook 11
+
+Run from the repository root with the paired and exclusions CSVs from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/11_missing_data_and_sample_design.ipynb
 ```
 
 ## Notebook index
