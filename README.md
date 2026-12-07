@@ -8,7 +8,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb) has been run and verified. It summarizes forecast errors on the matched sample and assesses sensitivity using leave-one-summer-out estimates and a whole-summer bootstrap.
 - [Notebook 02](notebooks/02_ols_model_fit_and_inference.ipynb) has been run and verified. It fits a descriptive regression to PJM revisions and uses simulated data to compare model fit, tests, and intervals.
 - [Notebook 03](notebooks/03_dummies_group_effects_anova_and_chow.ipynb) has been run and verified. It compares PJM revision gains by zone and uses simulated data to demonstrate group regression, analysis of variance, pairwise contrasts, and the Chow test.
-- Notebooks 04–18 are scaffolded.
+- [Notebook 04](notebooks/04_marginal_effects_and_transformations.ipynb) has been run and verified. It covers marginal slopes and transformation tests.
+- Notebooks 05–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -60,6 +61,17 @@ jupyter execute --timeout=180 --inplace notebooks/03_dummies_group_effects_anova
 - [Figure 1 · PJM revision gains by zone](figures/notebook_03/01_revision_gains_by_zone.png)
 - [Figure 2 · Simulated group regression lines](figures/notebook_03/02_common_and_group_specific_slopes.png)
 - [Figure 3 · Simulated means by schedule](figures/notebook_03/03_group_by_schedule_interaction.png)
+
+## Reproduce Notebook 04
+
+Run from the repository root with the paired CSV from Notebook 00.
+
+```sh
+python3 -m pip install pandas numpy matplotlib scipy nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/04_marginal_effects_and_transformations.ipynb
+```
+
+- [Figure 1 · Revision gain and marginal slope](figures/notebook_04/01_pjm_quadratic_and_marginal_slope.png)
 
 ## Notebook index
 
