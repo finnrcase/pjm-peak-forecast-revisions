@@ -18,7 +18,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 11](notebooks/11_missing_data_and_sample_design.ipynb) has been run and verified. It covers coverage audits and estimation with missing outcomes.
 - [Notebook 12](notebooks/12_panel_data_and_fixed_effects.ipynb) has been run and verified. It audits PJM panel coverage and illustrates fixed effects on synthetic data.
 - [Notebook 13](notebooks/13_random_effects_and_panel_model_selection.ipynb) has been run and verified. It compares panel estimators and model tests on synthetic data.
-- Notebooks 14–18 are scaffolded.
+- [Notebook 14](notebooks/14_causal_design_and_difference_in_differences.ipynb) has been run and verified. It illustrates difference-in-differences and assignment checks on synthetic data.
+- Notebooks 15–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -171,6 +172,15 @@ Run from the repository root. This notebook generates its own synthetic data.
 ```sh
 python3 -m pip install pandas numpy scipy matplotlib nbclient ipykernel
 jupyter execute --timeout=180 --inplace notebooks/13_random_effects_and_panel_model_selection.ipynb
+```
+
+## Reproduce Notebook 14
+
+Run from the repository root. This notebook generates its own synthetic data.
+
+```sh
+python3 -m pip install pandas numpy scipy matplotlib nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/14_causal_design_and_difference_in_differences.ipynb
 ```
 
 ## Notebook index
