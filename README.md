@@ -20,7 +20,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 13](notebooks/13_random_effects_and_panel_model_selection.ipynb) has been run and verified. It compares panel estimators and model tests on synthetic data.
 - [Notebook 14](notebooks/14_causal_design_and_difference_in_differences.ipynb) has been run and verified. It illustrates difference-in-differences and assignment checks on synthetic data.
 - [Notebook 15](notebooks/15_instrumental_variables_and_2sls.ipynb) has been run and verified. It illustrates 2SLS and instrument diagnostics on synthetic data.
-- Notebooks 16–18 are scaffolded.
+- [Notebook 16](notebooks/16_simultaneous_supply_and_demand.ipynb) has been run and verified. It illustrates structural supply and demand with synthetic markets.
+- Notebooks 17–18 are scaffolded.
 
 ## Reproduce the pilot
 
@@ -191,6 +192,15 @@ Run from the repository root. This notebook generates its own synthetic data.
 ```sh
 python3 -m pip install pandas numpy scipy nbclient ipykernel
 jupyter execute --timeout=180 --inplace notebooks/15_instrumental_variables_and_2sls.ipynb
+```
+
+## Reproduce Notebook 16
+
+Run from the repository root. This notebook generates its own synthetic data.
+
+```sh
+python3 -m pip install pandas numpy scipy matplotlib nbclient ipykernel
+jupyter execute --timeout=180 --inplace notebooks/16_simultaneous_supply_and_demand.ipynb
 ```
 
 ## Notebook index
