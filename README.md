@@ -1,10 +1,10 @@
 # Do Grid Demand Forecast Revisions Improve Accuracy? Evidence from PJM
 
-When PJM revises its summer electricity peak forecast, does accuracy improve? We compare successive annual forecasts for the same PJM zone and target summer against the same eventual weather-normalized peak. The held-out comparison uses the older forecast, newer forecast, fixed halfway update, and latest weather-normalized peak publicly available at the newer forecast’s issue date. All four are scored on the same later summers. A secondary analysis examines the association between accuracy gains and the size of large-customer demand adjustments.
+When PJM revises its summer electricity peak forecast, does accuracy improve? We compare successive annual forecasts for the same PJM zone and target summer against the same eventual weather-normalized peak. The held-out comparison uses the older forecast, newer forecast, fixed halfway update, and latest weather-normalized peak publicly available at the newer forecast’s issue date. All four are scored on the same five verified 2025 zone rows. The available records do not support an association analysis for large-customer adjustments.
 
 ## Current status
 
-- [Notebook 00](notebooks/00_pjm_records_and_clean_comparisons.ipynb) has been run and verified. The pilot pairs 30 successive forecasts across five PJM zones for summers 2023–2025. The Dominion 2025 example is a data check. The held-out analysis is planned in Notebook 17.
+- [Notebook 00](notebooks/00_pjm_records_and_clean_comparisons.ipynb) has been run and verified. The pilot pairs 30 successive forecasts across five PJM zones for summers 2023–2025. The Dominion 2025 example is a data check. Notebook 17 reports the verified holdout comparison.
 - [Notebook 01](notebooks/01_forecast_errors_descriptive_statistics_and_uncertainty.ipynb) has been run and verified. It summarizes forecast errors on the matched sample and assesses sensitivity using leave-one-summer-out estimates and a whole-summer bootstrap.
 - [Notebook 02](notebooks/02_ols_model_fit_and_inference.ipynb) has been run and verified. It fits a descriptive regression to PJM revisions and uses simulated data to compare model fit, tests, and intervals.
 - [Notebook 03](notebooks/03_dummies_group_effects_anova_and_chow.ipynb) has been run and verified. It compares PJM revision gains by zone and uses simulated data to demonstrate group regression, analysis of variance, pairwise contrasts, and the Chow test.
@@ -21,7 +21,8 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 14](notebooks/14_causal_design_and_difference_in_differences.ipynb) has been run and verified. It illustrates difference-in-differences and assignment checks on synthetic data.
 - [Notebook 15](notebooks/15_instrumental_variables_and_2sls.ipynb) has been run and verified. It illustrates 2SLS and instrument diagnostics on synthetic data.
 - [Notebook 16](notebooks/16_simultaneous_supply_and_demand.ipynb) has been run and verified. It illustrates structural supply and demand with synthetic markets.
-- Notebooks 17–18 are scaffolded.
+- [Notebook 17](notebooks/17_held_out_pjm_results_and_project_brief.ipynb) has been run and verified. It reports the publication-date audit and common-sample 2025 scorecard.
+- Notebook 18 is scaffolded.
 
 ## Reproduce the pilot
 
@@ -201,6 +202,15 @@ Run from the repository root. This notebook generates its own synthetic data.
 ```sh
 python3 -m pip install pandas numpy scipy matplotlib nbclient ipykernel
 jupyter execute --timeout=180 --inplace notebooks/16_simultaneous_supply_and_demand.ipynb
+```
+
+## Reproduce Notebook 17
+
+Run from the repository root with Notebook 00’s committed paired CSV, exclusions and source manifest. No downloads are needed.
+
+```sh
+python3 -m pip install pandas numpy matplotlib nbclient ipykernel
+MPLBACKEND=Agg jupyter execute --timeout=180 --inplace notebooks/17_held_out_pjm_results_and_project_brief.ipynb
 ```
 
 ## Notebook index
