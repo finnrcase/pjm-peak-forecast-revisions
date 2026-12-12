@@ -22,7 +22,7 @@ When PJM revises its summer electricity peak forecast, does accuracy improve? We
 - [Notebook 15](notebooks/15_instrumental_variables_and_2sls.ipynb) has been run and verified. It illustrates 2SLS and instrument diagnostics on synthetic data.
 - [Notebook 16](notebooks/16_simultaneous_supply_and_demand.ipynb) has been run and verified. It illustrates structural supply and demand with synthetic markets.
 - [Notebook 17](notebooks/17_held_out_pjm_results_and_project_brief.ipynb) has been run and verified. It reports the publication-date audit and common-sample 2025 scorecard.
-- Notebook 18 is scaffolded.
+- [Notebook 18](notebooks/18_mixed_final_review.ipynb) has been run and verified. It provides mixed active-recall checkpoints for Notebooks 00–17.
 
 ## Reproduce the pilot
 
@@ -211,6 +211,14 @@ Run from the repository root with Notebook 00’s committed paired CSV, exclusio
 ```sh
 python3 -m pip install pandas numpy matplotlib nbclient ipykernel
 MPLBACKEND=Agg jupyter execute --timeout=180 --inplace notebooks/17_held_out_pjm_results_and_project_brief.ipynb
+```
+
+## Reproduce Notebook 18
+
+Run from the repository root with NumPy, SciPy, nbclient and ipykernel available.
+
+```sh
+jupyter execute --timeout=180 --inplace notebooks/18_mixed_final_review.ipynb
 ```
 
 ## Notebook index
